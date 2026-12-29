@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "mineru-local": {
+      "command": "wsl",
+      "args": [
+        "-d",
+        "Ubuntu",
+        "--",
+        "/home/<WSL_USER>/mineru_env/bin/python",
+        "/home/<WSL_USER>/mineru_mcp/server.py"
+      ]
+    }
+  }
+}
