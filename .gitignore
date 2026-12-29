@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.tmp
+*.log
+.env
+.DS_Store
+Thumbs.db
+mineru_outputs/
+*.pdf
+*.pptx
+*.docx
